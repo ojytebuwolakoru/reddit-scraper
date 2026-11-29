@@ -1,37 +1,4 @@
-# Reddit Scraper - Posts, Comments & Subreddits (`scrapingmonkey/reddit-scraper`) Actor
-
-Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, user posts and comments, profiles, and media metadata to JSON, CSV, or Excel.
-
-## Pricing
-
-from $0.55 / 1,000 reddit posts
-
-This Actor is paid per event. You are not charged for the Apify platform usage, but only a fixed price for specific events.
-Since this Actor supports Apify Store discounts, the price gets lower the higher subscription plan you have.
-
-## What's an Apify Actor?
-
-An Actor is a serverless cloud program that runs on the Apify platform. It has two run modes.
-In Batch mode, an Actor accepts a well-defined JSON input, performs an action which can take anything from a few seconds to a few hours,
-and optionally produces a well-defined JSON output, datasets with results, or files in key-value store.
-In Standby mode, an Actor provides a web server which can be used as a website, API, or an MCP server.
-
-Apify vocabulary and the platform model are defined once, in the agent quickstart at https://apify.com/agents.md.
-
-## How to integrate an Actor?
-
-If asked about integration, you help developers integrate Actors into their projects.
-You adapt to their stack and deliver integrations that are safe, well-documented, and production-ready.
-
-Do not guess an integration path. Every one of them is in the agent quickstart at https://apify.com/agents.md: the Apify MCP server, Agent Skills with the Apify CLI, the JavaScript and Python clients, the REST API, and the account-free path for an agent with no human to sign in. It also carries the rule on stating cost before the first paid run.
-
-For examples already wired to this Actor's own input schema, see the [API](#api) section below.
-
-Each client library has reference documentation the quickstart does not restate: [JavaScript/TypeScript](https://docs.apify.com/api/client/js/docs.md) (`npm install apify-client`) and [Python](https://docs.apify.com/api/client/python/docs.md) (`pip install apify-client`).
-
-# README
-
-## Reddit Scraper - Posts, Comments & Subreddits
+# Reddit Scraper - Posts, Comments & Subreddits
 
 Scrape Reddit posts and comments by keyword or paste a public thread, subreddit or profile link. Export Reddit data to JSON, CSV or Excel with post text, source links, timestamps, scores and available media metadata.
 
@@ -41,12 +8,18 @@ Scrape Reddit posts and comments by keyword or paste a public thread, subreddit 
 - Track brand mentions and product feedback with recurring keyword searches. Join comments to posts or parent comments where identifiers are available.
 - Export one row per result from the Apify Dataset or integrate it with the Apify API.
 
-### Quick start
+### 🚀 Quick Start
 
-1. Select a mode.
-2. Enter search keywords or Reddit links for that mode.
-3. Choose the maximum number of results per input and optionally a maximum for the entire run.
-4. Start the Actor and open the Results table.
+Start scraping Reddit in minutes without installing any software or configuring your environment.
+
+1. Open the [Reddit Scraper on Apify](https://apify.com/scrapingmonkey/reddit-scraper).
+2. Create a free Apify account or sign in.
+3. Click **Try for free**.
+4. Configure your scraping input.
+5. Click **Start** to run the scraper.
+6. View and download the extracted Reddit data.
+
+No installation or coding required.
 
 Search Posts is the default mode. The sample search is `python packaging`.
 
